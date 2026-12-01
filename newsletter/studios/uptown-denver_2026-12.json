@@ -1,0 +1,90 @@
+{
+  "subject": "December at Uptown Denver: the $99 gift, Julia & holiday hours",
+  "preheader": "Give 30 days of F45 for $99, meet our Member of the Month, and plan around holiday hours.",
+  "month_name": "December",
+  "month_label": "December 2026",
+  "studio": {
+    "name": "Uptown Denver",
+    "schedule_url": "https://f45training.com/studio/uptowndenver/#schedule",
+    "instagram": "f45_training_uptowndenver",
+    "address": "464 E 19th Ave, Denver, CO",
+    "phone": "(303) 285-4147"
+  },
+  "lead": {
+    "headline": "Give 30 days of F45 for $99",
+    "body": "Know someone who keeps saying they'll start in January? Give them a head start: 30 days of F45 for $99. Members only, and just 45 gifts available at Uptown Denver.",
+    "button": "Gift a month",
+    "url": "https://form.jotform.com/263264437022048",
+    "image": "https://raw.githubusercontent.com/heathbowen-blip/f45-social-assets/888d29b95a3f7660146b14ecf971b959f893e35d/email/2026-12/chandler-north_gift.jpg",
+    "image_alt": "Red F45 kettlebell under a lit Christmas tree",
+    "fine_print": "Buy by Dec 31, 2026. Gift must be activated by Jan 15, 2027.",
+    "section": "The gift of F45"
+  },
+  "motm": {
+    "name": "Julia Theaman",
+    "meta": "8:15am class \u00b7 Member since 2025",
+    "instagram": "fooolia",
+    "image": "https://raw.githubusercontent.com/heathbowen-blip/f45-social-assets/1df7cf12dd6e2b6672330518e02b770f79d2ba9f/email/2026-12/uptown-denver_motm.jpg",
+    "image_alt": "Julia Theaman, Uptown Denver's December Member of the Month, with her dog on a mountain trail",
+    "quote": "The community and consistency.",
+    "love": "Julia says her favorite thing is always walking in the door knowing she's going to have a good workout, surrounded by people who push her to be her best that day.",
+    "story_title": "Why she'd tell a friend to try it",
+    "story": "You're going to get stronger and be encouraged to pick up weights you haven't before. The coaches here will support you every step of the way and know your limits better than you do!",
+    "facts": [
+      [
+        "Favorite workout",
+        "Lift Club & Two Fold"
+      ],
+      [
+        "Favorite exercise",
+        "Deadlifts"
+      ],
+      [
+        "What's changed",
+        "My muscle mass"
+      ],
+      [
+        "Fun fact",
+        "Born in Santiago, Chile"
+      ],
+      [
+        "Guilty pleasure",
+        "Real Housewives (any city) & Love Island UK"
+      ],
+      [
+        "Find her on Instagram",
+        "@fooolia"
+      ]
+    ],
+    "nominate_url": "https://form.jotform.com/262985415250056"
+  },
+  "events": [],
+  "blocks": [
+    {
+      "title": "Bring a friend for half off",
+      "lines": [
+        "Through Dec 31, friends and family get 50% off a drop-in or one-week pass when they train in the same class as you. Use code CHEER."
+      ]
+    },
+    {
+      "title": "Holiday hours",
+      "lines": [
+        "Dec 24 and Dec 31: first two morning classes only.",
+        "Dec 25 and Jan 1: closed."
+      ]
+    }
+  ],
+  "masthead": "December at Uptown Denver",
+  "note": {
+    "greeting": "Hey Uptown Denver,",
+    "lines": [
+      "December is busy, and that's exactly when an hour on the floor matters most. Thank you for keeping the energy high in every class.",
+      "This month you can give someone you love 30 days of F45 for $99, bring a friend to class for half off, and get to know December's Member of the Month. Holiday hours are below so you can plan your sweat around the festivities."
+    ],
+    "signoff": "See you in class,",
+    "signature": "Shannon & the Uptown Denver team"
+  },
+  "masthead_image": "https://raw.githubusercontent.com/heathbowen-blip/f45-social-assets/1df7cf12dd6e2b6672330518e02b770f79d2ba9f/email/2026-12/uptown-denver_masthead.png",
+  "masthead_teaser": "Gift of F45, Member spotlight, Holiday hours",
+  "title": "December Newsletter HSB"
+}

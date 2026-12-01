@@ -1,0 +1,81 @@
+{
+  "subject": "December at Santan Village: the $99 gift, Annginette & holiday hours",
+  "preheader": "Give 30 days of F45 for $99, meet our Member of the Month, and plan around holiday hours.",
+  "month_name": "December",
+  "month_label": "December 2026",
+  "studio": {
+    "name": "Santan Village",
+    "schedule_url": "https://f45training.com/studio/santanvillage/#schedule",
+    "instagram": "f45_training_santanvillage",
+    "address": "2810 S Market St #101, Gilbert, AZ",
+    "phone": "(480) 716-3590"
+  },
+  "lead": {
+    "headline": "Give 30 days of F45 for $99",
+    "body": "Know someone who keeps saying they'll start in January? Give them a head start: 30 days of F45 for $99. Members only, and just 45 gifts available at Santan Village.",
+    "button": "Gift a month",
+    "url": "https://form.jotform.com/263264437022048",
+    "image": "https://raw.githubusercontent.com/heathbowen-blip/f45-social-assets/888d29b95a3f7660146b14ecf971b959f893e35d/email/2026-12/chandler-north_gift.jpg",
+    "image_alt": "Red F45 kettlebell under a lit Christmas tree",
+    "fine_print": "Buy by Dec 31, 2026. Gift must be activated by Jan 15, 2027.",
+    "section": "The gift of F45"
+  },
+  "motm": {
+    "name": "Annginette D.",
+    "meta": "5am class \u00b7 Back at F45 in 2026",
+    "image": "https://raw.githubusercontent.com/heathbowen-blip/f45-social-assets/f922e329a4bf0b8e929968d8db2877936e4b66b3/email/2026-12/santan-village_motm.jpg",
+    "image_alt": "Annginette D., Santan Village's December Member of the Month",
+    "quote": "The workouts, the trainers and the overall energy of the class.",
+    "love": "That's Annginette's answer for what she loves most about F45. She first joined a few years ago, came back this year, and says the biggest change since is her confidence.",
+    "story_title": "Why she'd tell a friend to try it",
+    "story": "The inclusivity is amazing. The workouts are doable at any level and the trainers actually pay attention to you.",
+    "facts": [
+      [
+        "Favorite workouts",
+        "All the resistance classes"
+      ],
+      [
+        "Favorite exercise",
+        "Anything with kettlebells"
+      ],
+      [
+        "Fun fact",
+        "Got a hole in one the first time she ever played golf"
+      ],
+      [
+        "Guilty pleasure",
+        "Popcorn and chocolate during a movie"
+      ]
+    ],
+    "nominate_url": "https://form.jotform.com/262985415250056"
+  },
+  "events": [],
+  "blocks": [
+    {
+      "title": "Bring a friend for half off",
+      "lines": [
+        "Through Dec 31, friends and family get 50% off a drop-in or one-week pass when they train in the same class as you. Use code CHEER."
+      ]
+    },
+    {
+      "title": "Holiday hours",
+      "lines": [
+        "Dec 24 and Dec 31: first two morning classes only.",
+        "Dec 25 and Jan 1: closed."
+      ]
+    }
+  ],
+  "masthead": "December at Santan Village",
+  "note": {
+    "greeting": "Hey Santan Village,",
+    "lines": [
+      "December is busy, and that's exactly when an hour on the floor matters most. Thank you for keeping the energy high in every class.",
+      "This month you can give someone you love 30 days of F45 for $99, bring a friend to class for half off, and get to know December's Member of the Month. Holiday hours are below so you can plan your sweat around the festivities."
+    ],
+    "signoff": "See you in class,",
+    "signature": "Evan & the Santan Village team"
+  },
+  "masthead_image": "https://raw.githubusercontent.com/heathbowen-blip/f45-social-assets/1df7cf12dd6e2b6672330518e02b770f79d2ba9f/email/2026-12/santan-village_masthead.png",
+  "masthead_teaser": "Gift of F45, Member spotlight, Holiday hours",
+  "title": "December Newsletter HSB"
+}
