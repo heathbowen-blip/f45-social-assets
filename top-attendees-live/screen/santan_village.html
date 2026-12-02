@@ -4,13 +4,15 @@
 <script>
 // Since Nov 24, 2026 the slides live in Google Drive (My Drive > "Lobby Live Slides"), link-viewable, overwritten in place on G: by the
 // monthly scheduled task (same file ID every month; updates show within a few minutes). No GitHub push needed each month.
-// Window: the 16th through the 25th of each month in the studio's time zone; outside it, the welcome slide. GitHub copies are a fallback only.
+// Window: the 16th through the 25th of each month in the studio's time zone; outside it, hands off to the events board (events > promo > Welcome) since Dec 2026. GitHub copies are a fallback only.
 var TZ="America/Phoenix", SLIDE="1YHnQ_GTsI8HpVV5J455ZNYaYHHLMFjTS", WELCOME="1aV8yjUiutyTixrqFYcgizvDL8CysCMCX";
 var day=+new Intl.DateTimeFormat("en-US",{timeZone:TZ,day:"numeric"}).format(new Date());
-var live=day>=16&&day<=25, id=live?SLIDE:WELCOME, bust=Math.floor(Date.now()/600000);
+var live=day>=16&&day<=25;
+if(!live){location.replace("https://heathbowen-blip.github.io/f45-boards/events.html?studio=santan-village");}
+var id=SLIDE, bust=Math.floor(Date.now()/600000);
 var srcs=["https://lh3.googleusercontent.com/d/"+id+"=w1920?t="+bust,
           "https://drive.google.com/thumbnail?id="+id+"&sz=w1920&t="+bust,
-          live?"../current/santan_village.png":"../current/santan_village_welcome.png"];
+          "../current/santan_village.png"];
 var img=document.getElementById("s"), tries=0;
 img.onerror=function(){tries++; if(tries<srcs.length) img.src=srcs[tries];};
 img.src=srcs[0];
